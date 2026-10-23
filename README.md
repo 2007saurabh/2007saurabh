@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://github.com/2007saurabh">GitHub</a> •
   <a href="https://www.linkedin.com/in/saurabh-yadav-7658472a5/">LinkedIn</a> •
-  <a href="https://leetcode.com/u/2007saurabh/">LeetCode</a>
+  <a href="https://leetcode.com/u/2007saurabh/">LeetCode</a> •
   <a href="https://www.codechef.com/users/to0007saurabh/">CodeChef</a>
 </p>
 
