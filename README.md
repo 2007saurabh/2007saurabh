@@ -1,70 +1,102 @@
-<h1 align="center">Hi 👋, I'm Saurabh Yadav</h1>
-<h3 align="center">B.Tech CSE Student | Aspiring Software Developer</h3>
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=700&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Saurabh+Yadav;B.Tech+CSE+Student;Aspiring+Software+Developer" alt="Typing SVG" />
+</h1>
+
+<p align="center">
+  <a href="https://github.com/2007saurabh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/saurabh-yadav-7658472a5/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/2007saurabh/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://www.codechef.com/users/to0007saurabh/"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+  <a href="https://codolio.com/profile/2007saurabh"><img src="https://img.shields.io/badge/Codolio-6C63FF?style=for-the-badge&logo=codersrank&logoColor=white" alt="Codolio" /></a>
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700" alt="Animated divider" />
+</p>
+
+## 🚀 About Me
+
+🎓 **B.Tech Computer Science Engineering Student**  
+💻 **Passionate about Software Development and Problem Solving**  
+🌱 **Currently Learning:**
+- Data Structures & Algorithms
+- Java
+- Python
+- Cloud Computing
+- Web Development
+
+🎯 **Goal:** To become a skilled Software Engineer and contribute to impactful projects.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700" alt="Animated divider" />
+</p>
+
+## 🛠️ Tech Stack
+
+### Languages
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,c&theme=dark" alt="Programming languages" />
+</p>
+
+### Web Technologies
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="Web technologies" />
+</p>
+
+### Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,figma&theme=dark" alt="Developer tools" />
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700" alt="Animated divider" />
+</p>
+
+## 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=2007saurabh&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=2007saurabh&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=2007saurabh&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=2007saurabh&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=2007saurabh&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="GitHub contribution graph" />
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700" alt="Animated divider" />
+</p>
+
+## 🔥 LeetCode
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/2007saurabh?theme=dark&font=Karma&ext=contest&border=0&radius=20" alt="LeetCode stats" />
+</p>
+
+- **Username:** `2007saurabh`
+- Solving DSA and Competitive Programming Problems
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700" alt="Animated divider" />
+</p>
+
+## 📫 Connect With Me
 
 <p align="center">
   <a href="https://github.com/2007saurabh">GitHub</a> •
   <a href="https://www.linkedin.com/in/saurabh-yadav-7658472a5/">LinkedIn</a> •
   <a href="https://leetcode.com/u/2007saurabh/">LeetCode</a> •
-  <a href="https://www.codechef.com/users/to0007saurabh/">CodeChef</a>
+  <a href="https://codolio.com/profile/2007saurabh">Codolio</a>
 </p>
 
----
-
----
-
-## 🚀 About Me 
-🎓 B.Tech Computer Science Engineering Student  
-💻 Passionate about Software Development and Problem Solving  
-🌱 Currently Learning:  
-- Data Structures & Algorithms  
-- Java  
-- Python  
-- Cloud Computing  
-- Web Development  
-🎯 Goal: To become a skilled Software Engineer and contribute to impactful projects.
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-
-### Web Technologies
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
----
-
-## 📈 GitHub Stats
-[![Profile Views](https://komarev.com/ghpvc/?username=2007saurabh&color=blue&style=flat-square)](https://github.com/2007saurabh/2007saurabh)
-
-![](https://github-readme-stats.vercel.app/api?username=2007saurabh&show_icons=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=2007saurabh&layout=compact)
-
----
-
-## 🔥 LeetCode
-- Username: **2007saurabh**
-- Solving DSA and Competitive Programming Problems
-
----
-
-## 📫 Connect With Me
-- GitHub: https://github.com/2007saurabh
-- LinkedIn: https://www.linkedin.com/in/saurabh-yadav-7658472a5/
-- LeetCode: https://leetcode.com/u/2007saurabh/
-- Codolio : https://codolio.com/profile/2007saurabh
-
----
-
-⭐ *"Consistency beats intensity."*
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=%22Consistency+beats+intensity.%22;Keep+learning.+Keep+building.;One+problem+at+a+time." alt="Animated quote" />
+</p>
