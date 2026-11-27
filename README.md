@@ -3,51 +3,57 @@
 </h1>
 
 <p align="center">
-  <a href="https://github.com/2007saurabh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/saurabh-yadav-7658472a5/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/2007saurabh/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="https://www.codechef.com/users/to0007saurabh/"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
-  <a href="https://codolio.com/profile/2007saurabh"><img src="https://img.shields.io/badge/Codolio-6C63FF?style=for-the-badge&logo=codersrank&logoColor=white" alt="Codolio" /></a>
+  <a href="https://github.com/2007saurabh">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/saurabh-yadav-7658472a5/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/2007saurabh/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="https://www.codechef.com/users/to0007saurabh/">
+    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
+  </a>
+  <a href="https://codolio.com/profile/2007saurabh">
+    <img src="https://img.shields.io/badge/Codolio-6C63FF?style=for-the-badge&logo=codersrank&logoColor=white" alt="Codolio" />
+  </a>
 </p>
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700" alt="Animated divider" />
 </p>
 
-## 🚀 About Me
+<h2 align="center">🚀 About Me</h2>
 
-🎓 **B.Tech Computer Science Engineering Student**  
-💻 **Passionate about Software Development and Problem Solving**  
-🌱 **Currently Learning:**
-- Data Structures & Algorithms
-- Java
-- Python
-- Cloud Computing
-- Web Development
-
-🎯 **Goal:** To become a skilled Software Engineer and contribute to impactful projects.
+- 🎓 **B.Tech Computer Science Engineering Student**
+- 💻 **Passionate about Software Development and Problem Solving**
+- 🌱 **Currently Learning:** Data Structures & Algorithms, Java, Python, Cloud Computing, and Web Development
+- 🎯 **Goal:** To become a skilled Software Engineer and contribute to impactful projects.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700" alt="Animated divider" />
 </p>
 
-## 🛠️ Tech Stack
+<h2 align="center">🛠️ Tech Stack</h2>
 
-### Languages
+<h3 align="center">Languages</h3>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,python,c&theme=dark" alt="Programming languages" />
 </p>
 
-### Web Technologies
+<h3 align="center">Web Technologies</h3>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="Web technologies" />
 </p>
 
-### Tools
+<h3 align="center">Tools</h3>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,figma&theme=dark" alt="Developer tools" />
 </p>
-
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700" alt="Animated divider" />
 </p>
