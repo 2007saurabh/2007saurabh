@@ -106,3 +106,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=%22Consistency+beats+intensity.%22;Keep+learning.+Keep+building.;One+problem+at+a+time." alt="Animated quote" />
 </p>
+<p align="center">
+  <em>"Simplicity is about subtracting the obvious and adding the meaningful."</em><br/>
+  <sub>— John Maeda</sub>
+</p>
